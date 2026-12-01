@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Photo placeholder">
+  <rect width="200" height="200" fill="#e3eff3"/>
+  <circle cx="100" cy="78" r="36" fill="#a9c9d4"/>
+  <path d="M34 186c6-38 32-60 66-60s60 22 66 60z" fill="#a9c9d4"/>
+  <text x="100" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#164f63">photo.jpg</text>
+</svg>
